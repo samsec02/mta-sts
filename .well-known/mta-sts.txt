@@ -1,3 +1,4 @@
 version: STSv1
-mode: none
+mode: testing
+mx: *.mail.icloud.com
 max_age: 86400
